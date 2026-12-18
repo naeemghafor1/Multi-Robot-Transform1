@@ -1,25 +1,39 @@
 {
   "apps": [
     {
-      "name": "Car Driving Simulator OL",
-      "packageName": "com.dts.car.driving.simulator",
-      "targetAsin": "B0GFNKG9XL",
-      "storeUrl": "https://www.amazon.com/OL-Games-Driving-Simulator-Game/dp/B0GFNKG9XL",
-      "rewardedVideoURL": "https://files.catbox.moe/6bmh8p.mp4"
+      "name": "Multi Robot Transform",
+      "packageName": "com.kick.multi.robot.transformers.game.war.robots",
+      "targetAsin": "B07FCL4QXV",
+      "storeUrl": "https://www.amazon.com/Survival-Transform-Champions-Transforming-Transformation/dp/B07FCL4QXV",
+      "rewardedVideoURL": "https://files.catbox.moe/hwfzo0.mp4"
     },
     {
-      "name": "Midnight Car Racing",
-      "packageName": "com.car.racing.midnight.dts",
-      "targetAsin": "B0GX34M692",
-      "storeUrl": "https://www.amazon.com/Miami-Midnight-Car-Racing-Simulator/dp/B0GX34M692",
-      "rewardedVideoURL": "https://files.catbox.moe/57k2jn.mp4"
+      "name": "Multi Robot Transform",
+      "packageName": "com.kick.multi.robot.transformers.game.war.robots",
+      "targetAsin": "B07FCL4QXV",
+      "storeUrl": "https://www.amazon.com/Survival-Transform-Champions-Transforming-Transformation/dp/B07FCL4QXV",
+      "rewardedVideoURL": "https://files.catbox.moe/4fyqi3.mp4"
     },
     {
-      "name": "AirPlane Simulator",
-      "packageName": "com.ikk.flight.pilot.airplane.games",
-      "targetAsin": "B0BFQPLZS1",
-      "storeUrl": "https://www.amazon.com/Airplane-Simulator-Landing-Adventure-Games/dp/B0BFQPLZS1",
-      "rewardedVideoURL": "https://files.catbox.moe/8odv11.mp4"
+      "name": "Tzar Shooting",
+      "packageName": "com.gd.tzr.shot.game",
+      "targetAsin": "B0FGVSMGYN",
+      "storeUrl": "https://www.amazon.com/Offline-FPS-Shooting-Games-Critical/dp/B0FGVSMGYN",
+      "rewardedVideoURL": "https://files.catbox.moe/1zqv14.mp4"
+    },
+    {
+      "name": "Multi Robot Transform",
+      "packageName": "com.kick.multi.robot.transformers.game.war.robots",
+      "targetAsin": "B07FCL4QXV",
+      "storeUrl": "https://www.amazon.com/Survival-Transform-Champions-Transforming-Transformation/dp/B07FCL4QXV",
+      "rewardedVideoURL": "https://files.catbox.moe/4fyqi3.mp4"
+    },
+    {
+      "name": "Multi Robot 3",
+      "packageName": "com.robot.transform.multi.ek",
+      "targetAsin": "B0F41DN1CD",
+      "storeUrl": "https://www.amazon.com/Super-Multi-Robot-Transform-Battle-Shooting/dp/B0F41DN1CD",
+      "rewardedVideoURL": "https://files.catbox.moe/4fyqi3.mp4"
     }
   ]
 }
