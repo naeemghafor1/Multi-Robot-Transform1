@@ -15,6 +15,13 @@
       "rewardedVideoURL": "https://files.catbox.moe/hwfzo0.mp4"
     },
     {
+      "name": "Multi Robot Transform2",
+      "packageName": "com.kick.multi.robot.transformers.game.war.robots",
+      "targetAsin": "B07FCL4QXV",
+      "storeUrl": "https://www.amazon.com/Survival-Transform-Champions-Transforming-Transformation/dp/B07FCL4QXV",
+      "rewardedVideoURL": "https://files.catbox.moe/hwfzo0.mp4"
+    },
+    {
       "name": "Multi Robot 3",
       "packageName": "com.robot.transform.multi.ek",
       "targetAsin": "B0F41DN1CD",
@@ -22,14 +29,7 @@
       "rewardedVideoURL": "https://files.catbox.moe/0kfia5.mp4"
     },
     {
-      "name": "Multi Robot Transform",
-      "packageName": "com.kick.multi.robot.transformers.game.war.robots",
-      "targetAsin": "B07FCL4QXV",
-      "storeUrl": "https://www.amazon.com/Survival-Transform-Champions-Transforming-Transformation/dp/B07FCL4QXV",
-      "rewardedVideoURL": "https://files.catbox.moe/hwfzo0.mp4"
-    },
-    {
-      "name": "Multi Robot Transform",
+      "name": "Multi Robot Transform2",
       "packageName": "com.kick.multi.robot.transformers.game.war.robots",
       "targetAsin": "B07FCL4QXV",
       "storeUrl": "https://www.amazon.com/Survival-Transform-Champions-Transforming-Transformation/dp/B07FCL4QXV",
