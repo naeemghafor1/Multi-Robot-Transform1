@@ -5,7 +5,7 @@
       "packageName": "com.robot.transform.multi.ek",
       "targetAsin": "B0F41DN1CD",
       "storeUrl": "https://www.amazon.com/Super-Multi-Robot-Transform-Battle-Shooting/dp/B0F41DN1CD",
-      "rewardedVideoURL": "https://files.catbox.moe/0kfia5.mp4"
+      "rewardedVideoURL": "https://files.catbox.moe/wwpblk.mp4"
     },
     {
       "name": "Multi Robot Transform2",
@@ -41,6 +41,13 @@
       "targetAsin": "B0FGVSMGYN",
       "storeUrl": "https://www.amazon.com/Offline-FPS-Shooting-Games-Critical/dp/B0FGVSMGYN",
       "rewardedVideoURL": "https://files.catbox.moe/1zqv14.mp4"
+    },
+    {
+      "name": "bus Racing MP",
+      "packageName": "com.sh.bus.drive.school",
+      "targetAsin": "B0DJ6MLS94",
+      "storeUrl": "https://www.amazon.com/Driving-Simulator-Coach-Passengers-School/dp/B0DJ6MLS94",
+      "rewardedVideoURL": "https://files.catbox.moe/wwpblk.mp4"
     },
     {
       "name": "Car Transport Game",
