@@ -43,11 +43,11 @@
       "rewardedVideoURL": "https://files.catbox.moe/1zqv14.mp4"
     },
     {
-      "name": "Tzar Shooting",
-      "packageName": "com.gd.tzr.shot.game",
-      "targetAsin": "B0FGVSMGYN",
-      "storeUrl": "https://www.amazon.com/Offline-FPS-Shooting-Games-Critical/dp/B0FGVSMGYN",
-      "rewardedVideoURL": "https://files.catbox.moe/1zqv14.mp4"
+      "name": "Car Transport Game",
+      "packageName": "com.police.cargo.essm",
+      "targetAsin": "B0DWLJ28D4",
+      "storeUrl": "https://www.amazon.com/Police-Transport-Army-Vehicle-Cargotruck/dp/B0DWLJ28D4",
+      "rewardedVideoURL": "https://files.catbox.moe/u6qo9m.mp4"
     }
   ]
 }
